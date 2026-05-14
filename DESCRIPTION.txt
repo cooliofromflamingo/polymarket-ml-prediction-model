@@ -1,0 +1,3 @@
+Repo Name: polymarket-ml-prediction-model
+Title: Polymarket ML Prediction Model
+Description: Polymarket ML prediction model for BTC 5-min markets. Scikit-learn based ensemble with feature engineering from price, volume, and orderbook data. Open-source Python research.

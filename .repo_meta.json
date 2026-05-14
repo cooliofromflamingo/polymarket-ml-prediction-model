@@ -1,0 +1,1 @@
+{"title": "Polymarket ML Prediction Model", "slug": "polymarket-ml-prediction-model", "description": "Polymarket ML prediction model for BTC 5-min markets. Scikit-learn based ensemble with feature engineering from price, volume, and orderbook data. Open-source Python research."}
